@@ -1,0 +1,186 @@
+MINING & DRONE EVENT SCOUT — week of 2026-12-11
+Window: 2026-12-11 to 2027-12-11 (next 90 days checked first). This is a manual re-run one day after the 2026-12-10 report, so everything that report already covered is skipped.
+New this run: 7 events (1 High, 3 Medium, 3 Low) and 5 deadlines. 5 more items are listed as UNVERIFIED and were not added to the calendar.
+
+HOUSEKEEPING
+- event_scout_mining/events_seen.txt and the 2026-12-10 weekly file were never committed to the repo by earlier runs. I restored both from the attachments on the 2026-12-10 email, so duplicate-checking works again.
+
+HEADS-UP
+- Dec 14: Exploration 27 workshop proposals are due (already on your calendar). Dec 31: the Exploration 27 exhibitor early-bird ends (new, below).
+- Dec 18: the CRIAQ RDV Forum early-bird ends (already tracked). A startup rate of $100–250 applies to companies under 3 years old with fewer than 10 staff.
+- BHP Xplor 2027 (US$500K, equity-free, for exploration startups) says "applications open March 2027". No close date is posted. You need a business lead plus a senior technical co-applicant, so line up your PGeo partner now.
+- GAC-MAC 2027 abstract portal opens Dec 14; the close date is not posted. The Exploration 27 poster and expanded-abstract call is due in "winter 2027"; the date is not set.
+- ICRA 2027 announces its accepted workshops on Jan 31. Their poster calls (usually March–April) are the next opening for aerial manipulation.
+- Please re-check two items already on your calendar. On this pass, the Red Cloud Pre-PDAC Showcase page (redcloudfs.com/prepdac2027) shows a venue (Omni King Edward) but no dates, and xplor.aemq.org shows no 2027 dates. Keep the calendar holds (Mar 4–5 and Nov 1–4), but confirm them before booking travel.
+- CENGN Living Lab ($250K–$500K of co-funded testing; covers UAS and robotics) is still active. You can apply any time.
+- Forests Canada's "The Forest Conference" (formerly Forests Ontario) promises a fuller 2027 edition, but no date is set. It is usually held in February in Mississauga. Worth watching.
+
+EVENTS COUNT PER MONTH (new this run / total tracked, including earlier runs)
+Dec 2026: 1 / 3
+Jan 2027: 0 / 7
+Feb 2027: 1 / 6
+Mar 2027: 1 / 13
+Apr 2027: 0 / 6
+May 2027: 1 / 7
+Jun 2027: 2 / 7
+Jul 2027: 0 / 1
+Aug 2027: 0 / 2
+Sep 2027: 0 / 4
+Oct 2027: 0 / 1
+Nov 2027: 1 / 5
+Dec 2027 (to Dec 11): 0 / 1
+Gaps: July and October 2027 are thin. The only October event is Exploration 27, and few summer conference dates have been posted yet.
+
+EVENTS (High, then Medium, then Low)
+
+=== HIGH PRIORITY ===
+
+* CRV + Canadian AI 2027 (Conference on Robots and Vision, co-located with Canadian AI)
+  Date/time: Mon–Fri Jun 14–18, 2027 (times not posted; 9–5 assumed)
+  Location: MaRS Discovery District, 101 College St, Toronto, ON
+  Cost: Not published yet
+  URL: https://www.caiac.ca/en/conferences/canadianai-2027/home
+  Priority: High
+  Areas: Aerial manipulation · Forest drones
+  Gets me: Partners/testing, credibility
+  Why it matters: Canada's robotics and vision research community meets in downtown Toronto this year. It is the best local room to recruit aerial-manipulation and under-canopy perception collaborators from UofT, Waterloo, McGill and Laval.
+
+=== MEDIUM PRIORITY ===
+
+* SMART Remediation Seminar Series – Ottawa 2027
+  Date/time: Thu Feb 11, 2027 (times not posted; 9–5 assumed)
+  Location: Ottawa Conference & Event Centre, 200 Coventry Rd, Ottawa, ON
+  Cost: Not listed (Eventbrite)
+  URL: https://smartremediation.com/ottawa-smart-2027/
+  Priority: Medium
+  Areas: Tundra drones
+  Gets me: Customers
+  Why it matters: Ottawa's federal contaminated-sites crowd (CIRNAC/PSPC northern sites and their consultants) are the people who commission Arctic soil sampling. It complements the Toronto edition on Jan 28.
+
+* Aeromart Montréal 2027 (10th edition)
+  Date/time: Tue–Thu Mar 23–25, 2027 (times not posted; 9–5 assumed)
+  Location: Palais des congrès de Montréal, 1001 Place Jean-Paul-Riopelle, Montréal, QC
+  Cost: Not listed
+  URL: https://montreal.bciaerospace.com/
+  Priority: Medium
+  Areas: Aerial manipulation · Tundra drones
+  Gets me: Partners/testing (suppliers, prototyping), customers
+  Why it matters: Aerospace B2B meetings (13,000 pre-scheduled meetings in 2025) with a UAS and advanced air mobility track. It is a fast way to line up Quebec airframe, actuator and machining partners for a manipulator drone.
+
+* Energy Drone & Robotics Summit 2027 (11th)
+  Date/time: Mon Jun 21, 10:00 AM – Wed Jun 23, 1:00 PM CT, 2027
+  Location: The Woodlands Waterway Marriott, 1601 Lake Robbins Dr, The Woodlands (Houston), TX
+  Cost: Registration not yet open
+  URL: https://www.edrsummit.org/
+  Priority: Medium (out-of-region flagship, narrower fit)
+  Areas: Aerial manipulation
+  Gets me: Customers, partners
+  Why it matters: This is the flagship event for industrial drones and robots that touch things (contact NDT inspection, coating, sampling), and the energy and utility asset owners who pay for that work attend. Its speaker call closes Jan 19.
+
+=== LOW PRIORITY ===
+
+* CIFAL York Basic Drone Pilot Course (monthly)
+  Date/time: Sat Dec 19, 2026, 9:00 AM–4:00 PM. It repeats Jan 30, Feb 27 and then monthly to Dec 18. A thermography course runs Mar 6 and a mapping/forestry course Apr 17.
+  Location: ADERSIM Lab N004, Schulich Bldg, York University, 111 Ian Macdonald Blvd, Toronto, ON
+  Cost: $100 ($50 student); specialty courses priced on Eventbrite
+  URL: https://www.yorku.ca/cifal/drone-course/
+  Priority: Low
+  Areas: Forest drones · Aerial manipulation
+  Gets me: Partners (local drone network), skills
+  Why it matters: A cheap GTA way to get RPAS-certified and meet York's ADERSIM drone group. Beyond that its strategic value is low.
+
+* Toronto Tech Week 2027
+  Date/time: Mon May 31 – Fri Jun 4, 2027 (events throughout the day)
+  Location: Various venues, Toronto, ON
+  Cost: Mostly free side events
+  URL: https://www.torontotechweek.com/
+  Priority: Low
+  Areas: Acasta · Aerial manipulation
+  Gets me: Investors
+  Why it matters: More than 600 events in 2026 drew Toronto VCs and angels, and you could host your own mining-tech or drone side event cheaply. It is not mining- or drone-specific.
+
+* ADM Toronto / ATX Canada 2027
+  Date/time: Tue–Thu Nov 9–11, 2027 (times not posted; 9–5 assumed)
+  Location: Toronto Congress Centre, 650 Dixon Rd, Toronto, ON
+  Cost: Not listed
+  URL: https://www.admtoronto.com/
+  Priority: Low
+  Areas: Aerial manipulation
+  Gets me: Partners/testing (component suppliers, prototyping shops)
+  Why it matters: Automation and component suppliers gather 15 minutes from Mississauga, which makes it useful for sourcing gripper, actuator and arm hardware.
+
+DEADLINES (soonest first)
+
+* Sun Dec 20, 2026 — Workshop pre-proposal: RSS 2027 (Athens; workshops Jul 10–11)
+  What's due: Pre-proposal by 23:59 AoE (title, organizers, topic, format). A full proposal, by invitation, is due Apr 8, 2027.
+  URL: https://roboticsconference.org/information/cfw/
+  Why it matters: Co-organizing an aerial-manipulation or field-robotics workshop with established labs is the cheapest route to credibility with aerial-robotics researchers.
+
+* Thu Dec 31, 2026 — Exhibitor early-bird: Exploration 27 (Toronto, exhibition Oct 25–27, 2027)
+  What's due: Exhibitor booking at the early-bird rate. Options are a 6×6 ft kiosk (includes 1 delegate), a 10×10 booth (2 delegates) or a 20×10 booth (4 delegates).
+  URL: https://www.exploration27.com/exhibit
+  Why it matters: A kiosk at the once-a-decade exploration conference, themed on AI and innovation, is the best stage in the window for the prospect generator and Acasta.
+
+* Tue Jan 19, 2027 — Call for speakers: Energy Drone & Robotics Summit 2027
+  What's due: A talk proposal. Vendor talks must be co-presented with an asset-owner customer.
+  URL: https://www.edrcoalition.com/speaker-submittal
+  Why it matters: A slot at the flagship "robots that touch" event puts aerial manipulation in front of industrial buyers. A co-presenting partner would be needed.
+
+* Tue Jan 26, 2027 — Application: Mine the Gap Critical Minerals Challenge (TechConnect)
+  What's due: A free online application with a technology description ("Other" category available). The semifinalist virtual pitch is Feb 17. Finalists pitch at TechConnect World, Boston, Mar 23–25. Prizes are US$25K, $15K and $10K.
+  URL: https://techconnectworld.com/World2027/Mine-the-Gap-Critical-Minerals-Challenge/
+  Why it matters: A cheap shot at prize money and a pitch slot for the AI prospect generator. It leans toward US supply chain and processing, and I could not confirm that Canadian companies are eligible.
+
+* Fri Feb 12, 2027 — Early-rate registration: PDAC 2027 (Mar 7–10)
+  What's due: Registration. All Access costs $349 early / $539 regular for members and $649 / $849 for non-members. Membership is $185 a year, so joining first saves money. Ticket sales close Feb 26.
+  URL: https://pdac.ca/convention-2027/attending-2027
+  Why it matters: PDAC is the most important week of the year for Acasta, the prospect generator and Northshield.
+
+UNVERIFIED (not on the calendar; dates come from secondary sources only)
+- Area X.O + ONE9 "Dual-Use: From Problem to Market" workshop: Dec 16, 2026, Area X.O, Ottawa (hybrid). The date comes from an organizer LinkedIn post only. It is relevant to Arctic drones as dual-use.
+- CRV 2027 paper deadline: Feb 20, 2027. It was posted on LinkedIn by the program co-chair; the official CRV site is not updated yet.
+- IROS 2027 paper deadline: Mar 1, 2027. The date is from the IEEE RAS calendar; the official site has no call for papers yet.
+- CANSEC 2027: Jun 2–3, Cohere Centre (formerly EY Centre), Ottawa. Search snippets only. It is the main DND buyer event and relevant to Arctic drones.
+- BMO Global Metals, Mining & Critical Minerals Conference: Feb 28–Mar 3, 2027, Hollywood FL, invite-only. The dates come from issuer IR pages only.
+
+SOURCES THAT COULD NOT BE READ
+- WebFetch could not reach any host this run (DNS failure in this session's network setup). Every official page was read through Exa's fetch tool instead.
+- These failed in Exa too, or were not found:
+  - aeromontreal.ca/drones-seminar.html
+  - forests.org (2027 speakers page)
+  - cif-ifc.org (national conference and e-lectures pages)
+  - nwtgeoscience.ca/gsforum
+  - mines-et-environnement.cim.org homepage (the 2027 prospectus PDF loaded instead)
+  - ontariowoodlot.com/events
+  - dmz.torontomu.ca/apply
+  - mississauga.ca small-business page
+  - the NORCAT Sudbury Catalyst Fund article
+  - northernminer.com event calendar
+  - the official CANSEC 2027 and ICUAS 2027 pages (ICUAS still shows 2026)
+- These were not reached in time: Ontario Together, Summer Company, Velocity, Volta, L-SPARK, Unearthed, Mitacs events, Plan Nord and the Elevate festival site.
+
+CONSIDERED BUT EXCLUDED (new this run; earlier exclusions are in the 2026-12-10 file)
+- FPInnovations RISF webinar "Forest Operations Resilience & Fires" (Feb 17, online) and "Autonomous Trucks" (Jan 20): members-only webinars with a small audience. You could ask denis.rousseau@fpinnovations.ca for guest access.
+- Wildfire Resiliency & Training Summit (Apr 17–21, Prince George, BC): a BC practitioner event, not a flagship. It was also excluded last run.
+- Metals Investor Forum Vancouver (Jan 22–23 and May 21–22) and the CIM Sudbury meetings (Jan 21, Mar 25, Apr 22): out-of-region repeats, or small branch events. Both were excluded last run.
+- Precious Metals Summit PDAC 1-on-1 program (Mar 8–9, Toronto): invitation-only for qualified investors and issuers.
+- Precious Metals Summit Beaver Creek 2027: dates are not posted. Issuer applications open Dec 15, for issuers only.
+- Automate 2027 (May 10–13, Las Vegas) and its Startup Challenge: a general automation show, not a flagship for your areas. The 2027 Startup Challenge deadline is not posted (2026's was Jan 30), so watch for it if you want a $10K robotics pitch.
+- Web Summit Vancouver (May 25–28): a general tech event outside the region.
+- Canadian National Counter-UAS Conference (Apr 8–9, Ottawa, $1,100): about counter-drone systems, not manipulation. It was also excluded last run.
+- Colloque Drone d'Urgence (May 11, Trois-Rivières): first responders only, and the date comes from LinkedIn only.
+- AEAC Student UAS Competition (May 14–16, Medicine Hat): a student event outside the region, with an unverified date.
+- Canadian AI 2027 paper deadline (Feb 12) and its Graduate Student Symposium abstracts (Mar 20): general AI venue and student track.
+- ICUAS 2027 (Feb 5 paper deadline): already tracked. Its official site still shows 2026, so re-check before submitting.
+- CES 2027 (Jan 6–9), Tech Nexus Montréal (Apr 15–18) and the ICCAIA conference (Mar 24–25): general consumer tech, or aerospace policy.
+- Mitacs (Dec 31 and Mar 31 dates): those are University of Calgary internal deadlines. Mitacs itself is rolling.
+- ArcticNet ASM2027 session call (expected Apr–May 2027) and RemTech 2027 abstracts (expected mid-June): pattern-based guesses only; there is no 2027 call yet.
+- PDAC 2028 Technical Program proposals (expected Mar–Apr 2027): inferred from last year's cycle, so UNVERIFIED.
+- OJEP 2027–28 intake (probably about June 2027): not announced, and it funds tenure holders, not you.
+- Ontario FSIIP Stage I (Mar 19, 2027): requires projects of at least $3M by wood processors, and harvesting is excluded. The date was seen in search results only.
+- Ontario Critical Minerals Innovation Fund, NORCAT Innovation Acceleration Program, CDL 2026/27, NEXT 36, Techstars Spring, MaRS FOAK Lab, CanNor 2027–28 EOI, IDEaS counter-UAS sandbox, Defence Drone Initiative supply arrangement, NRCan IFIT: all closed, or not a fit.
+- Altitude Accelerator Investor Readiness (Winter 2027; free; Brampton, serves Mississauga): accepting applications but no deadline shown, and it is invite-only for companies with traction. Worth a look.
+- Polar Continental Shelf Program 2027 logistics requests: the regular cycle is closed. Out-of-cycle requests are considered on a cost-recovery basis, which may matter for the Nunavut pilot.
+- Nunavut Research Institute research licence: there is no deadline, but you will need one for the 2027 pilot. Apply early; it requires evidence of community consultation (nri.nu.ca).
+- SEG 2027: no conference this year (the next is SEG 2028 in Whistler).
+- #DisruptMining, Mines and Money Americas, OPA symposium 2027, Thunder Bay exploration showcase, CMIC 2027, OMA Meet the Miners, WIM/YMP Toronto 2027: no 2027 edition or date found. I'll recheck WIM in February.

@@ -71,3 +71,15 @@
 2027-01-19 | EVENT | CIM Toronto Branch Luncheon (date changed from 2027-01-21) | Toronto | https://www.cim.org/events | 2026-12-10
 2027-03-09 | EVENT | PDAC 2027 – Mining meets AI 2.0 + geophysics sessions announced (update) | Toronto | https://pdac.ca/convention-2027/programming-2027/technical-program-2027/mining-meets-ai-2-0-2027 | 2026-12-10
 2027-05-24 | EVENT | ICRA 2027 – aerial robotics + field robotics workshops announced (update) | Seoul | https://tc-on-aerial-robotics.github.io/ws-icra-2027/ | 2026-12-10
+2027-06-14 | EVENT | CRV + Canadian AI 2027 (Conference on Robots and Vision) | Toronto | https://www.caiac.ca/en/conferences/canadianai-2027/home | 2026-12-11
+2027-02-11 | EVENT | SMART Remediation Seminar Series – Ottawa 2027 | Ottawa | https://smartremediation.com/ottawa-smart-2027/ | 2026-12-11
+2027-03-23 | EVENT | Aeromart Montréal 2027 | Montréal | https://montreal.bciaerospace.com/ | 2026-12-11
+2027-06-21 | EVENT | Energy Drone & Robotics Summit 2027 | The Woodlands (Houston) | https://www.edrsummit.org/ | 2026-12-11
+2026-12-19 | EVENT | CIFAL York Basic Drone Pilot Course (monthly) | Toronto | https://www.yorku.ca/cifal/drone-course/ | 2026-12-11
+2027-05-31 | EVENT | Toronto Tech Week 2027 | Toronto | https://www.torontotechweek.com/ | 2026-12-11
+2027-11-09 | EVENT | ADM Toronto / ATX Canada 2027 | Toronto | https://www.admtoronto.com/ | 2026-12-11
+2026-12-20 | DEADLINE | Workshop pre-proposal - RSS 2027 | - | https://roboticsconference.org/information/cfw/ | 2026-12-11
+2026-12-31 | DEADLINE | Exhibitor early-bird - Exploration 27 | - | https://www.exploration27.com/exhibit | 2026-12-11
+2027-01-19 | DEADLINE | Call for speakers - Energy Drone & Robotics Summit 2027 | - | https://www.edrcoalition.com/speaker-submittal | 2026-12-11
+2027-01-26 | DEADLINE | Application - Mine the Gap Critical Minerals Challenge (TechConnect) | - | https://techconnectworld.com/World2027/Mine-the-Gap-Critical-Minerals-Challenge/ | 2026-12-11
+2027-02-12 | DEADLINE | Early-rate registration - PDAC 2027 | - | https://pdac.ca/convention-2027/attending-2027 | 2026-12-11
