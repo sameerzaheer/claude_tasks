@@ -1,0 +1,73 @@
+2026-12-03 | EVENT | CIM Toronto December Social | Toronto | https://www.eventbrite.ca/e/cim-toronto-2026-december-social-tickets-2004663734193 | 2026-11-26
+2026-12-08 | EVENT | TGDG Holiday Mixer | Toronto | https://tgdg.wildapricot.org/event-6914947/Registration | 2026-11-26
+2026-12-15 | EVENT | TGDG Talk: The Role of Magnetotelluric (MT) in Porphyry Systems | Toronto | https://tgdg.wildapricot.org/event-6931398/Registration | 2026-11-26
+2027-01-24 | EVENT | Vancouver Resource Investment Conference (VRIC) 2027 | Vancouver | https://vricmedia.com/conference/vancouver | 2026-11-26
+2027-01-25 | EVENT | AME Mineral Exploration Roundup 2027 | Vancouver | https://ameroundup.ca/register/ | 2026-11-26
+2027-03-04 | EVENT | Red Cloud Pre-PDAC Mining Showcase 2027 | Toronto | https://redcloudfs.com/prepdac2027/ | 2026-11-26
+2027-03-05 | EVENT | Metals Investor Forum - Toronto | Toronto | https://metalsinvestorforum.com/metals-investor-forum-toronto/ | 2026-11-26
+2027-03-07 | EVENT | PDAC 2027 Convention | Toronto | https://www.pdac.ca/convention/attend/registration/fee-and-pass-info | 2026-11-26
+2027-04-19 | EVENT | Nunavut Mining Symposium 2027 | Iqaluit | https://www.nunavutminingsymposium.ca/ | 2026-11-26
+2027-05-02 | EVENT | CIM CONNECT 2027 + APCOM 2027 | Montreal | https://apcom2027.cim.org/about-apcom/ | 2026-11-26
+2027-05-17 | EVENT | XPONENTIAL 2027 (AUVSI) | Miami Beach | https://xponential.org/2027/about.cfm | 2026-11-26
+2027-09-07 | EVENT | Commercial UAV Expo 2027 | Las Vegas | https://www.expouav.com/about/ | 2026-11-26
+2027-10-23 | EVENT | Exploration 27 (Decennial Mineral Exploration Conference) | Toronto | https://www.exploration27.com/ | 2026-11-26
+2026-12-07 | EVENT | ArcticNet Annual Scientific Meeting (ASM) 2026 | Halifax | https://event.fourwaves.com/asm2026/registration | 2026-11-26
+2027-01-21 | EVENT | CIM Toronto Branch Luncheon | Toronto | https://www.cim.org/subsites/branches/toronto/toronto-branch-events/ | 2026-11-26
+2027-06-13 | EVENT | GAC-MAC 2027 Annual Meeting | Whitehorse | https://event.fourwaves.com/whitehorse2027 | 2026-11-26
+2027-06-13 | EVENT | Mines & Environment Symposium 2027 | Rouyn-Noranda | https://mines-et-environnement.cim.org/en/ | 2026-11-26
+2027-09-19 | EVENT | Mining Forum Americas 2027 | Colorado Springs | https://americas.miningforum.com/ | 2026-11-26
+2027-01-14 | EVENT | Canadian Mining Hall of Fame Induction Dinner 2027 | Toronto | https://mininghalloffame.ca/annual-ceremony/ | 2026-11-26
+2027-03-06 | EVENT | YMP 2027 Awards | Toronto | https://www.eventbrite.ca/e/ymp-2027-awards-tickets-2000417109424 | 2026-11-26
+2027-04-06 | EVENT | IAWF 2027 Online Global Conference | Online | https://www.iawfonline.org/event/2027-online-conference/ | 2026-11-26
+2027-05-24 | EVENT | ICRA 2027 | Seoul | https://2027.ieee-icra.org/ | 2026-11-26
+2026-12-11 | DEADLINE | Poster display application - AME Roundup 2027 | Vancouver | https://ameroundup.ca/get-involved/poster-display-applications/ | 2026-11-26
+2027-02-20 | DEADLINE | Call for speakers - Commercial UAV Expo 2027 | Las Vegas | https://www.expouav.com/call-for-speakers/ | 2026-11-26
+2026-12-10 | EVENT | YMP Speaker Series: An Evening with Edward Burtynsky | Toronto | https://www.eventbrite.ca/e/ymp-speaker-series-an-evening-with-edward-burtynsky-tickets-2004857806669 | 2026-12-10
+2026-12-10 | EVENT | CIM GTA West 2026 Holiday Party | Burlington | https://www.eventbrite.ca/e/cim-gta-west-2026-holiday-party-tickets-2004494074737 | 2026-12-10
+2026-12-14 | EVENT | Waterloo RoboHub Fall Symposium 2026 | Waterloo | https://uwaterloo.ca/robohub/events/waterloo-robohub-fall-symposium-2026 | 2026-12-10
+2027-01-21 | EVENT | InvestorTalk Toronto (InvestorNews) | Toronto | https://investornews.com/events/investortalk-toronto-thursday-january-21-2027-at-howland-room-the-national-club/ | 2026-12-10
+2027-01-26 | EVENT | TD Cowen 18th Annual Global Mining Conference — INVITE-ONLY | Toronto | https://investors.gmin.gold/English/events-and-presentations/event-details/2027/TD-Cowen-18th-Annual-Global-Mining-Conference-2027-6WX7gKQz8h/default.aspx | 2026-12-10
+2027-01-28 | EVENT | SMART Remediation Seminar Series – Toronto 2027 | Mississauga | https://www.eventbrite.ca/e/smart-remediation-seminar-series-toronto-2027-tickets-1996006220336 | 2026-12-10
+2027-02-02 | EVENT | Colloque transformation numérique du secteur forestier (2e édition) | Québec City | https://web.fpinnovations.ca/upcoming-events/ | 2026-12-10
+2027-02-10 | EVENT | Colloque SSF 2027 (Semaine des sciences forestières, Université Laval) | Québec City | https://www.oifq.com/10-fevrier-2027-colloque-ssf-2027/ | 2026-12-10
+2027-02-10 | EVENT | Aqsarniit Trade Show & Conference 2027 | Ottawa | https://www.atsc.show/ | 2026-12-10
+2027-02-24 | EVENT | CRIAQ RDV Forum 2027 – Collaborative Mission | Montréal | https://www.criaq.aero/en/rdv-forum-2027/ | 2026-12-10
+2027-02-25 | EVENT | CIM Toronto Branch February 2027 Luncheon | Toronto | https://www.cim.org/subsites/branches/toronto/toronto-branch-events/ | 2026-12-10
+2027-03-02 | EVENT | AFF Global 2027 (Aerial Firefighting conference) | Anaheim | https://tangentlink-events.com/affg2027 | 2026-12-10
+2027-03-05 | EVENT | PDAC short course: Applied AI and machine learning in mineral exploration and mining (SRK) | Toronto | https://pdac.ca/convention-2027/programming-2027/short-courses-2027/applied-ai-and-machine-learning-in-mineral-exploration-and-mining-2027 | 2026-12-10
+2027-03-05 | EVENT | PDAC short course: Regional geochemistry to drill targeting: How to do it right | Toronto | https://pdac.ca/convention-2027/attending-2027/schedule-2027 | 2026-12-10
+2027-03-06 | EVENT | KEGS 2027 Symposium | Toronto | https://kegsonline.ca/KEGS-2027-Symposium | 2026-12-10
+2027-03-08 | EVENT | Benchmark Summit 2027 Toronto | Toronto | https://www.benchmarkminerals.com/events/summit-toronto | 2026-12-10
+2027-03-10 | EVENT | Americana 2027 (Réseau Environnement) | Montréal | https://www.reseau-environnement.com/event/americana-2027-75/track | 2026-12-10
+2027-03-16 | EVENT | Emesent Demo Day – Toronto 2027 | Toronto | https://www.emesent.com/events | 2026-12-10
+2027-03-31 | EVENT | Nunavik Mining Workshop 2027 | Kuujjuaq | https://nunavikminingworkshop.ca/ | 2026-12-10
+2027-04-13 | EVENT | RMI conferences: Environnement, mines et développement durable + État de l'or et des métaux stratégiques | Québec City | https://www.magazinermi.ca/evenements-a-venir/ | 2026-12-10
+2027-04-13 | EVENT | Rendez-vous de la connaissance forestière: Feux de forêt – prévenir, lutter et régénérer (online) | Online | https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/forets/evenements/rendez-vous-connaissance-amenagement-durable | 2026-12-10
+2027-04-21 | EVENT | DiscoveryX 2027 (Ontario Centre of Innovation) | Toronto | https://www.discoveryxconference.ca/ | 2026-12-10
+2027-04-27 | EVENT | OFIA 84th Annual Convention (Ontario Forest Industries Association) | Toronto | https://ofia.com/annual-convention/ | 2026-12-10
+2027-05-10 | EVENT | GeoIgnite 2027 (national geospatial leadership conference) | Ottawa | https://gogeomatics.ca/geoignite-events/ | 2026-12-10
+2027-05-11 | EVENT | 2027 OPFA Conference & AGM | Thunder Bay | https://opfa.ca/2027-opfa-conference-agm/ | 2026-12-10
+2027-05-11 | EVENT | Explo Abitibi 2027 (AEMQ) | Rouyn-Noranda | https://aemq.org/ | 2026-12-10
+2027-06-01 | EVENT | THE Mining Investment Event of the North 2027 — INVITE-ONLY | Québec City | https://www.themininginvestmentevent.com/register | 2026-12-10
+2027-06-09 | EVENT | Canadian Mining Expo (CME) 2027 | Timmins | https://crm.canadianminingexpo.com/event/detailpage/id/30 | 2026-12-10
+2027-06-14 | EVENT | ICUAS 2027 (International Conference on Unmanned Aircraft Systems) | Fortaleza | https://uasconferences.com/2027_icuas/ | 2026-12-10
+2027-07-20 | EVENT | 2027 Toronto Robotics Conference (UofT Robotics Institute) | Mississauga | https://robotics.utoronto.ca/2027-toronto-robotics-conference/ | 2026-12-10
+2027-08-01 | EVENT | COFE 2027 (Council on Forest Engineering) | Québec City | https://cofe.org/save-the-date-cofe-2027-in-quebec-canada/ | 2026-12-10
+2027-08-23 | EVENT | Forest Genetics 2027 (Canadian Forest Genetics Association biennial) | Fredericton | https://cfga2027.oa-event.com/ | 2026-12-10
+2027-09-24 | EVENT | CEM Muskoka Capital Event 2027 | Minett (Muskoka) | https://cem.ca/services/events/ | 2026-12-10
+2027-09-27 | EVENT | IROS 2027 (IEEE/RSJ Intelligent Robots and Systems) | Florence | https://2027.ieee-iros.org/ | 2026-12-10
+2027-11-01 | EVENT | Mine Closure 2027 (ACG international conference) | Banff | https://www.acgmineclosure.com/ | 2026-12-10
+2027-11-01 | EVENT | Xplor 2027 (AEMQ Québec Mining Exploration Convention) | Montréal | https://aemq.org/ | 2026-12-10
+2027-11-03 | EVENT | AFAT 84e congrès annuel (Association forestière de l'Abitibi-Témiscamingue) | Val-d'Or | https://afat.qc.ca/activites-et-evenements/congres-annuel/forum-forestier-regional/ | 2026-12-10
+2027-11-15 | EVENT | Québec Mines + Énergie 2027 | Québec City | https://mrnf.gouv.qc.ca/en/quebec-mines/ | 2026-12-10
+2027-12-06 | EVENT | ArcticNet Annual Scientific Meeting 2027 (ASM2027) | Winnipeg | https://arcticnet.ca/conferences/upcoming-conferences/ | 2026-12-10
+2026-12-14 | DEADLINE | Workshop proposal (full- or half-day) - Exploration 27 – Call for Workshops | - | https://www.exploration27.com/program | 2026-12-10
+2026-12-15 | DEADLINE | Startup expression of interest (free) - Mining Innovation Without Borders (MIWB) Brazil 2027 | - | https://fiemglab.com.br/miwb2027/?lang=en | 2026-12-10
+2027-01-19 | DEADLINE | Grant application (up to $50,000) - Polar Knowledge Canada – Polar Regions Research and Activities Grant 2027–28 | - | https://www.canada.ca/en/polar-knowledge/funding/awards/polar-regions-research-activities-grant.html | 2026-12-10
+2027-01-25 | DEADLINE | Expression of interest (Round 4) - OVIN R&D Partnership Fund (Ontario Vehicle Innovation Network) | - | https://www.ovinhub.ca/programs/ | 2026-12-10
+2027-02-05 | DEADLINE | Paper / workshop proposal - ICUAS 2027 (Fortaleza, Brazil) | - | https://uasconferences.com/2027_icuas/ | 2026-12-10
+2027-03-11 | DEADLINE | Abstract (≤300 words) - Mine Closure 2027 (Banff, Nov 1–3) | - | https://www.acgmineclosure.com/authors/ | 2026-12-10
+2027-04-26 | DEADLINE | Poster / spotlight submission - ICRA 2027 Workshop on Field Robotics (May 24, Seoul) | - | https://norlab-ulaval.github.io/icra_workshop_field_robotics/ | 2026-12-10
+2027-01-19 | EVENT | CIM Toronto Branch Luncheon (date changed from 2027-01-21) | Toronto | https://www.cim.org/events | 2026-12-10
+2027-03-09 | EVENT | PDAC 2027 – Mining meets AI 2.0 + geophysics sessions announced (update) | Toronto | https://pdac.ca/convention-2027/programming-2027/technical-program-2027/mining-meets-ai-2-0-2027 | 2026-12-10
+2027-05-24 | EVENT | ICRA 2027 – aerial robotics + field robotics workshops announced (update) | Seoul | https://tc-on-aerial-robotics.github.io/ws-icra-2027/ | 2026-12-10
